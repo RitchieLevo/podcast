@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buen Rollo Podcast | Conversaciones con buena vibra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Floating Elements Background -->
+    <div class="floating-elements">
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-dot"></div>
+        <div class="floating-dot"></div>
+        <div class="floating-dot"></div>
+        <div class="floating-line"></div>
+        <div class="floating-line"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-broadcast-tower"></i>
+                    </div>
+                    <span class="logo-text">Buen Rollo Podcast</span>
+                </div>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#episodios" class="nav-link">Episodios</a></li>
+                    <li><a href="#anfitriones" class="nav-link">Anfitriones</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+
+                <a href="#escuchar" class="btn btn-primary nav-cta">Escuchar ahora</a>
+
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    El podcast para empezar la semana con <span class="highlight">buena vibra</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Conversaciones sin filtro con invitados increíbles sobre música, tendencias y cómo sobrevivir a la vida con una sonrisa.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-platform spotify">
+                        <i class="fab fa-spotify"></i>
+                        <span>Spotify</span>
+                    </a>
+                    <a href="#" class="btn btn-platform apple">
+                        <i class="fab fa-apple"></i>
+                        <span>Apple Podcast</span>
+                    </a>
+                    <a href="#" class="btn btn-platform youtube">
+                        <i class="fab fa-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+                </div>
+
+                <a href="#ultimo-episodio" class="btn btn-secondary">
+                    <i class="fas fa-play"></i>
+                    Ver último episodio
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <div class="sound-wave-animation">
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                        <div class="wave-bar"></div>
+                    </div>
+                    <!-- Aquí iría la imagen generada del micrófono -->
+                    <div class="hero-visual">
+                        <div class="microphone-graphic">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <div class="pulse-ring"></div>
+                        <div class="pulse-ring"></div>
+                        <div class="pulse-ring"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64 C240,120 480,0 720,64 C960,128 1200,32 1440,64 L1440,120 L0,120 Z" fill="#101242"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Último Episodio -->
+    <section class="latest-episode" id="ultimo-episodio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Último episodio
+                    <span class="title-accent"></span>
+                </h2>
+            </div>
+
+            <div class="episode-card featured">
+                <div class="episode-info">
+                    <div class="episode-badge">
+                        <span class="episode-number">#27</span>
+                        <span class="episode-tag">Nuevo</span>
+                    </div>
+                    <h3 class="episode-title">Aprender a soltar sin perder el estilo</h3>
+                    <p class="episode-description">
+                        En este episodio hablamos sobre cómo dejar ir lo que ya no nos sirve manteniendo nuestra esencia. 
+                        Consejos prácticos, historias reales y mucha buena energía.
+                    </p>
+                    <div class="episode-meta">
+                        <span class="episode-duration">
+                            <i class="far fa-clock"></i> 52:34
+                        </span>
+                        <span class="episode-date">
+                            <i class="far fa-calendar"></i> 15 Enero 2025
+                        </span>
+                    </div>
+                    <div class="episode-guests">
+                        <span class="guest-label">Invitados:</span>
+                        <span class="guest-name">María González</span>
+                        <span class="guest-name">Carlos Ruiz</span>
+                    </div>
+                </div>
+
+                <div class="episode-player">
+                    <audio id="episode-audio" controls style="width: 100%; margin-bottom: 20px;">
+                        <source src="audios/Lluvia_ácida_y_el_planeta_que_suda.m4a" type="audio/mp4">
+                        Tu navegador no soporta audio HTML5
+                    </audio>
+                    <button class="play-btn" id="play-btn">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <div class="time-display">
+                            <span id="current-time">0:00</span>
+                            <span id="total-time">52:34</span>
+                        </div>
+                    </div>
+                    <div class="player-controls">
+                        <button class="control-btn">
+                            <i class="fas fa-backward"></i>
+                        </button>
+                        <button class="control-btn">
+                            <i class="fas fa-forward"></i>
+                        </button>
+                        <button class="control-btn">
+                            <i class="fas fa-volume-up"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Episodios Populares -->
+    <section class="popular-episodes" id="episodios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Episodios que no te puedes perder
+                    <span class="title-accent"></span>
+                </h2>
+            </div>
+
+            <div class="episodes-grid">
+                <!-- Episode Card 1 -->
+                <div class="episode-card">
+                    <div class="episode-number-badge">#15</div>
+                    <div class="episode-content">
+                        <h4 class="episode-card-title">Cómo crear hábitos que realmente funcionan</h4>
+                        <p class="episode-card-description">
+                            Estrategias probadas para construir rutinas sostenibles.
+                        </p>
+                        <div class="episode-card-meta">
+                            <span class="duration"><i class="far fa-clock"></i> 45:20</span>
+                        </div>
+                    </div>
+                    <button class="btn-play-small">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+
+                <!-- Episode Card 2 -->
+                <div class="episode-card">
+                    <div class="episode-number-badge">#22</div>
+                    <div class="episode-content">
+                        <h4 class="episode-card-title">Música que cambia tu estado de ánimo</h4>
+                        <p class="episode-card-description">
+                            Playlist científicamente diseñada para subir tu energía.
+                        </p>
+                        <div class="episode-card-meta">
+                            <span class="duration"><i class="far fa-clock"></i> 38:15</span>
+                        </div>
+                    </div>
+                    <button class="btn-play-small">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+
+                <!-- Episode Card 3 -->
+                <div class="episode-card">
+                    <div class="episode-number-badge">#19</div>
+                    <div class="episode-content">
+                        <h4 class="episode-card-title">Networking sin perder tu autenticidad</h4>
+                        <p class="episode-card-description">
+                            Cómo conectar con personas manteniendo tu esencia.
+                        </p>
+                        <div class="episode-card-meta">
+                            <span class="duration"><i class="far fa-clock"></i> 51:42</span>
+                        </div>
+                    </div>
+                    <button class="btn-play-small">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anfitriones -->
+    <section class="hosts" id="anfitriones">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Las voces detrás del buen rollo
+                    <span class="title-accent"></span>
+                </h2>
+            </div>
+
+            <div class="hosts-grid">
+                <!-- Host 1 -->
+                <div class="host-card">
+                    <div class="host-image">
+                        <div class="host-avatar">
+                            <span class="avatar-initials">AL</span>
+                        </div>
+                        <div class="host-social">
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="host-info">
+                        <h3 class="host-name">Ana López</h3>
+                        <p class="host-role">Co-fundadora & Host</p>
+                        <p class="host-bio">
+                            Comunicadora apasionada por las historias que inspiran. 
+                            10 años en radio y podcasting.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Host 2 -->
+                <div class="host-card">
+                    <div class="host-image">
+                        <div class="host-avatar">
+                            <span class="avatar-initials">DM</span>
+                        </div>
+                        <div class="host-social">
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="host-info">
+                        <h3 class="host-name">David Martínez</h3>
+                        <p class="host-role">Co-fundador & Host</p>
+                        <p class="host-bio">
+                            Productor musical y creador de contenido. 
+                            Experto en tendencias digitales.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Host 3 -->
+                <div class="host-card">
+                    <div class="host-image">
+                        <div class="host-avatar">
+                            <span class="avatar-initials">SR</span>
+                        </div>
+                        <div class="host-social">
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="host-info">
+                        <h3 class="host-name">Sofía Ramírez</h3>
+                        <p class="host-role">Host Invitada</p>
+                        <p class="host-bio">
+                            Psicóloga especializada en bienestar emocional. 
+                            Aporta perspectiva única en cada episodio.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="contacto">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2 class="newsletter-title">No te pierdas de nada</h2>
+                    <p class="newsletter-description">
+                        Sé el primero en enterarte de los nuevos episodios y eventos exclusivos.
+                    </p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            id="email" 
+                            placeholder="tu@email.com" 
+                            class="form-input"
+                            required
+                        >
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Suscribirse
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <p class="form-note">Sin spam, solo buen rollo. ✌️</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-broadcast-tower"></i>
+                        </div>
+                        <span class="logo-text">Buen Rollo Podcast</span>
+                    </div>
+                    <p class="footer-tagline">Conversaciones positivas para gente con buena vibra.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Enlaces</h4>
+                        <ul>
+                            <li><a href="#episodios">Episodios</a></li>
+                            <li><a href="#anfitriones">Anfitriones</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Política de Privacidad</a></li>
+                            <li><a href="#">Términos de Uso</a></li>
+                            <li><a href="#">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-spotify"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-apple"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Buen Rollo Podcast. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
